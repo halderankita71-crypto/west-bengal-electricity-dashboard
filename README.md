@@ -1,8 +1,12 @@
-# West Bengal Electricity Dashboard
+<img width="81" height="25" alt="image" src="https://github.com/user-attachments/assets/624b8b2a-8781-4839-8adc-d4fde8024500" /># West Bengal Electricity Dashboard
 
 An interactive Excel dashboard that analyses electricity bills and energy consumption for **1,000 households across 23 West Bengal districts**, served by **CESC** and **WBSEDCL**. All money values are in ₹ (INR).
 
 ## Highlights
+
+<img width="913" height="840" alt="image" src="https://github.com/user-attachments/assets/b777fc1d-b83a-44c8-a9dc-7799b88d3674" />
+<img width="924" height="840" alt="image" src="https://github.com/user-attachments/assets/569dd829-3841-467c-8209-c73b1123bfe2" />
+
 
 | Metric | Value |
 |---|---|
