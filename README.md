@@ -4,8 +4,9 @@ An interactive Excel dashboard that analyses electricity bills and energy consum
 
 ## Highlights
 
-<img width="913" height="840" alt="image" src="https://github.com/user-attachments/assets/b777fc1d-b83a-44c8-a9dc-7799b88d3674" />
-<img width="916" height="528" alt="image" src="https://github.com/user-attachments/assets/416823c4-5cb9-4eb7-8338-d12682ac227f" />
+<img width="907" height="840" alt="image" src="https://github.com/user-attachments/assets/865be5d4-7ad9-44f9-b50f-6aef1a36f064" />
+
+<img width="916" height="499" alt="image" src="https://github.com/user-attachments/assets/a3df14f0-b466-4669-a4bf-6f3d3e4dc5da" />
 
 
 | Metric | Value |
