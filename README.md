@@ -294,7 +294,7 @@ git clone https://github.com/<your-username>/<repo-name>.git
 - Port to **Power BI** or Python (pandas, statsmodels) for automated refresh.
 
 ## 18. Author and licence
-**Author:** `<Your Name>` · [GitHub](https://github.com/<your-username>) · [LinkedIn](<your-linkedin-url>) · `<your-email>`
+**Author:** `<Ankita Halder>` · [GitHub](https://github.com/<halderankita71-crypto>) · [LinkedIn](<https://www.linkedin.com/in/ankita-halder-411a57251/>) · `<halderankita71@gmail.com>`
 
 **Licence:** `<MIT / CC BY 4.0 / All rights reserved>`. The data is synthetic/sample data for learning and demonstration. Tariffs are illustrative and not official.
 
