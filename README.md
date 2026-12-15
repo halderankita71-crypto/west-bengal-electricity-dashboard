@@ -9,16 +9,6 @@ An interactive Excel dashboard that analyses electricity bills and energy consum
 <img width="916" height="499" alt="image" src="https://github.com/user-attachments/assets/a3df14f0-b466-4669-a4bf-6f3d3e4dc5da" />
 
 
-| Metric | Value |
-|---|---|
-| Total bills | ₹11,20,512 |
-| Average bill per customer | ₹1,120.51 |
-| Average units per household per month | 174.0 kWh |
-| AC penetration | 18.7% |
-| Average units with AC vs without AC | 379.2 kWh vs 126.8 kWh (+252.4 kWh) |
-| High consumers (above 300 units) | 16.3% of households |
-| Customer share | WBSEDCL 85.7%, CESC 14.3% |
-| Forecast (Apr-26 to Jun-26) | about 160 to 164 kWh per month |
 
 # ⚡ Electricity Bills & Energy Consumption Analytics Dashboard
 ### West Bengal households · CESC & WBSEDCL · ₹ INR · Excel (Power Query, Pivot Tables, Slicers, FORECAST.ETS)
